@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.header {
+  background-color: #fff;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  justify-content:center;
+  align-items: center;
+  position:relative;
+  display:flex;
+}
+
+.logo {
+  float: left;
+  margin-right: 20px;
+}
+
+.logo img {
+  height: 30px;
+}
+
+.nav {
+  float: left;
+  justify-content: space-between;
+}
+
+.nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav li {
+  display: inline-block;
+  margin-right: 20px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #333;
+}
+
+.search {
+    position: relative;
+    margin: 0 15px;
+}
+
+.search {
+  float: right;
+  margin-right: 20px;
+}
+
+.search input {
+  /* padding: 10px; */
+  border: 1px solid #ccc;
+
+    padding: 8px 10px;
+    border-radius: 20px;
+    width: 290px;
+}
+
+.search-icon {
+    position: absolute; 
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.hero {
+  background-color: #f5f5f5;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.5;
+  margin-bottom: 40px;
+}
+
+.hero button {
+  background-color: #007bff;
+  color: #fff;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.trusted {
+  background-color: #fff;
+  padding: 40px 0;
+  text-align: center;
+}
+
+.trusted h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.trusted p {
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 40px;
+}
+
+.trusted .logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.trusted .logos img {
+  width: 100px;
+  height: auto;
+  margin: 0 10px;
+}
+
+.courses {
+  background-color: #f5f5f5;
+  padding: 40px 0;
+}
+
+.courses h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.courses .container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.courses .course {
+  width: 250px;
+  margin: 0 20px 20px 0;
+  padding: 20px;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.courses .course img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.courses .course h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.courses .course p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.courses .course .price {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.learners {
+  background-color: #fff;
+  padding: 40px 0;
+}
+
+.learners h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.learners .container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.learners .learner {
+  width: 300px;
+  margin: 0 20px 20px 0;
+  padding: 20px;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.learners .learner .quote {
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.learners .learner .author {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.learners .learner .course {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.learners .learner .button {
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.viewing {
+  background-color: #f5f5f5;
+  padding: 40px 0;
+}
+
+.viewing h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.viewing .container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.viewing .course {
+  width: 250px;
+  margin: 0 20px 20px 0;
+  padding: 20px;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.viewing .course img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.viewing .course h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.viewing .course p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.viewing .course .price {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.categories {
+  background-color: #fff;
+  padding: 40px 0;
+}
+
+.categories h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.categories .container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.categories .category {
+  width: 200px;
+  margin: 0 20px 20px 0;
+  padding: 20px;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.categories .category img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.categories .category h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.categories .category p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+
+
+.top-container {
+  background-color: #f2f2f2;
+  padding: 20px;
+  text-align: center;
+}
+
+.content {
+  padding: 20px;
+  text-align: center;
+}
+
+.button {
+  display: inline-block;
+  background-color: #4CAF50;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.footer {
+  background-color: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 10px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 5px;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.logo {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+.language-button {
+  display: inline-block;
+  background-color: #f2f2f2;
+  border: none;
+  color: black;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 4px;
+  margin-left: auto;
+}
+
+.language-button:hover {
+  background-color: #ddd;
+}
+
+
+
+
+
+/* 
+footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      background-color: #1c1c1c;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 30px;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      color: #fff;
+    }
+
+    .language-select {
+      background-color: #fff;
+      color: #242424;
+      border: none;
+      border-radius: 5px;
+      padding: 10px 15px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .language-select:hover {
+      background-color: #ddd;
+    }
+
+    .language-select .globe {
+      display: inline-block;
+      width: 16px;
+      height: 16px;
+      background-color: #242424;
+      border-radius: 50%;
+      position: relative;
+    }
+
+    .language-select .globe::before {
+      content: "";
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background-color: #fff;
+      border-radius: 50%;
+      top: 5px;
+      left: 5px;
+    }
+
+    .language-select .globe::after {
+      content: "";
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      background-color: #fff;
+      border-radius: 50%;
+      top: 8px;
+      left: 8px;
+    }
+
+    .language-select .globe::before {
+      content: "";
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background-color: #fff;
+      border-radius: 50%;
+      top: 5px;
+      left: 5px;
+    }
+
+    .language-select .globe::after {
+      content: "";
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      background-color: #fff;
+      border-radius: 50%;
+      top: 8px;
+      left: 8px;
+    }
+
+    .udemy-logo {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .udemy-logo .logo-text {
+      font-size: 24px;
+      font-weight: bold;
+      color: #845df7;
+    }
+
+    .udemy-logo .logo-icon {
+      width: 32px;
+      height: 32px;
+      background-color: #845df7;
+      border-radius: 5px;
+      position: relative;
+    }
+
+    .udemy-logo .logo-icon::before {
+      content: "";
+      position: absolute;
+      width: 16px;
+      height: 16px;
+      background-color: #fff;
+      border-radius: 50%;
+      top: 8px;
+      left: 8px;
+    }
+
+    .copyright {
+      color: #878787;
+      font-size: 14px;
+    } */
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+<div class="header">
+  <div class="logo">
+    <img src="https://www.udemy.com/staticx/udemy/images/v7/logo-udemy.svg" alt="Udemy Logo">
+  </div>
+  <div class="nav">
+    <ul>
+      <li><a href="#">Categories</a></li>
+    </ul>
+  </div>
+  <div class="search">
+    <input type="text" placeholder="Search for anything">
+    <button class="search-icon"><i class="fas fa-search"></i></button>
+  </div>
+  <div class="nav">
+    <ul>
+      <li><a href="#">Udemy Business</a></li>
+      <li><a href="#">Teach on Udemy</a></li>
+    </ul>
+  </div>
+  <div class="nav">
+    <ul>
+        <a href="#" class="icon-link"><i class="fas fa-shopping-cart"></i></a>
+        <li><a href="#">Log in</a></li>
+      <li><a href="#">Sign up</a></li>
+      <a href="#" class="icon-link"><i class="fas fa-globe"></i></a>
+    </ul>
+  </div>
+</div>
+
+<div class="hero">
+  <h1>Jump into learning for less</h1>
+  <p>If you're new to Udemy, we've got good news: For a limited time, courses start at just $13.99 for new learners! Shop now.</p>
+  <button>Shop Now</button>
+</div>
+
+<div class="trusted">
+  <h2>Trusted by over 15,000 companies and millions of learners around the world</h2>
+  <div class="logos">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Volkswagen_Logo.svg/1024px-Volkswagen_Logo.svg.png" alt="Volkswagen Logo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Samsung_logo.svg/1200px-Samsung_logo.svg.png" alt="Samsung Logo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Cisco_Systems_Logo.svg/2560px-Cisco_Systems_Logo.svg.png" alt="Cisco Logo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/P%26G_logo.svg/1200px-P%26G_logo.svg.png" alt="P&G Logo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Hewlett-Packard_Enterprise_logo.svg/2000px-Hewlett-Packard_Enterprise_logo.svg.png" alt="Hewlett Packard Enterprise Logo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Citi_logo.svg/1200px-Citi_logo.svg.png" alt="Citi Logo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Ericsson_logo.svg/1024px-Ericsson_logo.svg.png" alt="Ericsson Logo">
+  </div>
+</div>
+
+<div class="courses">
+  <h2>A broad selection of courses</h2>
+  <p>Choose from over 220,000 online video courses with new additions published every month</p>
+  <div class="container">
+    <div class="course">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-python-programming-dark-bg.svg" alt="Python Programming Course">
+      <h3>Python</h3>
+      <p>Learn the basics of Python programming, from syntax and data types to functions, loops, and more. This course is designed for beginners and covers all the essential concepts you need to start coding in Python.</p>
+      <p class="price">$74.99</p>
+    </div>
+    <div class="course">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-excel-dark-bg.svg" alt="Microsoft Excel Course">
+      <h3>Microsoft Excel</h3>
+      <p>Master the essential skills of Microsoft Excel, including data analysis, formatting, and creating charts. This course will help you become a more efficient and effective user of Excel.</p>
+      <p class="price">$49.99</p>
+    </div>
+    <div class="course">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-web-dev-dark-bg.svg" alt="Web Development Course">
+      <h3>Web Development</h3>
+      <p>Learn the fundamental skills of web development, including HTML, CSS, and JavaScript. This course will guide you through the process of building interactive websites and web applications.</p>
+      <p class="price">$69.99</p>
+    </div>
+    <div class="course">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-javascript-dark-bg.svg" alt="JavaScript Course">
+      <h3>JavaScript</h3>
+      <p>Expand your knowledge of JavaScript programming, from variables and functions to object-oriented programming and DOM manipulation. This course will help you create dynamic and interactive web experiences.</p>
+      <p class="price">$59.99</p>
+    </div>
+    <div class="course">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-data-science-dark-bg.svg" alt="Data Science Course">
+      <h3>Data Science</h3>
+      <p>Discover the fascinating world of data science, including data analysis, machine learning, and statistical modeling. This course will help you unlock insights from data and solve real-world problems.</p>
+      <p class="price">$79.99</p>
+    </div>
+    <div class="course">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-aws-dark-bg.svg" alt="Amazon AWS Course">
+      <h3>Amazon AWS</h3>
+      <p>Explore the powerful platform of Amazon Web Services (AWS), including compute, storage, databases, and networking. This course will guide you through the process of deploying and managing applications on AWS.</p>
+      <p class="price">$89.99</p>
+    </div>
+    <div class="course">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-drawing-dark-bg.svg" alt="Drawing Course">
+      <h3>Drawing</h3>
+      <p>Unleash your creativity and learn the fundamentals of drawing, from basic shapes to perspective and shading. This course will help you develop your artistic skills and express yourself through art.</p>
+      <p class="price">$59.99</p>
+    </div>
+  </div>
+</div>
+
+<div class="courses">
+  <h2>Expand your career opportunities with Python</h2>
+  <p>Take one of Udemy's range of Python courses and learn how to code using this incredibly useful language. Its simple syntax and readability makes Python perfect for Flask, Django, data science, and machine learning. You'll learn how to build everything from games to sites to apps.</p>
+  <button>Explore Python</button>
+  <div class="container">
+    <div class="course">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-python-programming-dark-bg.svg" alt="The Complete Python Bootcamp From Zero to Hero">
+      <h3>The Complete Python Bootcamp From Zero to Hero...</h3>
+      <p>Jose Portilla, Pierian Training</p>
+      <p>4.6★★★★★ (513,798)</p>
+      <p class="price">$74.99</p>
+    </div>
+    <div class="course">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-python-programming-dark-bg.svg" alt="100 Days of Code: The Complete Python Pro Bootcamp">
+      <h3>100 Days of Code: The Complete Python Pro...</h3>
+      <p>Dr. Angela Yu, Developer and Lead Instructor</p>
+      <i class="fas fa-shopping-cart"></i>      <p class="price">$74.99</p>
+      <p>Bestseller</p>
+    </div>
+    <div class="course">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-python-programming-dark-bg.svg" alt="Automate the Boring Stuff with Python Programming">
+      <h3>Automate the Boring Stuff with Python Programming</h3>
+      <p>Al Sweigart</p>
+      <p>4.7★★★★★ (113,693)</p>
+      <p class="price">$74.99</p>
+    </div>
+    <div class="course">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-python-programming-dark-bg.svg" alt="Python for Data Science and Machine Learning Bootcamp">
+      <h3>Python for Data Science and Machine Learning Bootcamp</h3>
+      <p>Jose Portilla, Pierian Training</p>
+      <p>4.6★★★★★ (144,872)</p>
+      <p class="price">$99.99</p>
+    </div>
+    <div class="course">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-python-programming-dark-bg.svg" alt="Python Programming - From Basics to Advanced level">
+      <h3>Python Programming - From Basics to Advanced level</h3>
+      <p>EdYoda for Business, Dipesh Sharma</p>
+      <p>4.4★★★★★ (7,274)</p>
+      <p class="price">$49.99</p>
+    </div>
+  </div>
+</div>
+
+<div class="learners">
+  <h2>How learners like you are achieving their goals</h2>
+  <div class="container">
+    <div class="learner">
+      <p class="quote">“I am proud to say that after a few months of taking this course...I passed my exam and am now an AWS Certified Cloud Practitioner! This content was exactly what the CCP exam covered.”</p>
+      <p class="author">Will A</p>
+      <p class="course">[NEW] Ultimate AWS Certified Cloud Practitioner - 2022</p>
+      <button class="button">Learn More</button>
+    </div>
+    <div class="learner">
+      <p class="quote">“This course helped me freshen up on my product manager skills and land a job at Facebook! Thanks guys :)”</p>
+      <p class="author">Ron F</p>
+      <p class="course">Become a Product Manager | Learn the Skills & Get the Job</p>
+      <button class="button">Learn More</button>
+    </div>
+    <div class="learner">
+      <p class="quote">“One of the best courses on management and leadership I have come across so far. The advice is practical, and examples highly relatable. Would help anyone become a better manager.”</p>
+      <p class="author">Phillip W</p>
+      <p class="course">Leadership: Practical Leadership Skills</p>
+      <button class="button">Learn More</button>
+    </div>
+    <div class="learner">
+      <p class="quote">“I highly buddin prior kr become”</p>
+      <p class="author">Steve M</p>
+      <p class="course">Teach Your First Online Course: A Complete Guide</p>
+      <button class="button">Learn More</button>
+    </div>
+  </div>
+</div>
+
+<div class="viewing">
+  <h2>Learners are viewing</h2>
+  <div class="container">
+    <div class="course">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-python-programming-dark-bg.svg" alt="100 Days of Code: The Complete Python Pro Bootcamp">
+      <h3>100 Days of Code: The Complete Python Pro Bootcamp</h3>
+      <p>Dr. Angela Yu, Developer and Lead Instructor</p>
+      <p>4.7★★★★★ (314,466)</p>
+      <p class="price">$74.99</p>
+      <p>Bestseller</p>
+    </div>
+    <div class="course">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-web-dev-dark-bg.svg" alt="The Complete 2024 Web Development Bootcamp">
+      <h3>The Complete 2024 Web Development Bootcamp</h3>
+      <p>Dr. Angela Yu, Developer and Lead Instructor</p>
+      <p>4.7★★★★★ (394,625)</p>
+      <p class="price">$74.99</p>
+      <p>Bestseller</p>
+    </div>
+    <div class="course">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-python-programming-dark-bg.svg" alt="The Complete Python Bootcamp From Zero to Hero">
+      <h3>The Complete Python Bootcamp From Zero to Hero...</h3>
+      <p>Jose Portilla, Pierian Training</p>
+      <p>4.6★★★★★ (513,798)</p>
+      <p class="price">$74.99</p>
+    </div>
+    <div class="course">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-aws-dark-bg.svg" alt="[NEW] Ultimate AWS Certified Cloud Practitioner CLF-C02">
+      <h3>[NEW] Ultimate AWS Certified Cloud Practitioner CLF-C02</h3>
+      <p>Stephane Maarek | AWS Certified Cloud Practitioner</p>
+      <p>4.7★★★★★ (214,905)</p>
+      <p class="price">$84.99</p>
+      <p>Bestseller</p>
+    </div>
+    <div class="course">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-aws-dark-bg.svg" alt="Ultimate AWS Certified Solutions Architect Associate - 2023">
+      <h3>Ultimate AWS Certified Solutions Architect Associate...</h3>
+      <p>Stephane Maarek | AWS Certified Cloud Practitioner</p>
+      <p>4.7★★★★★ (230,552)</p>
+      <p class="price">$84.99</p>
+      <p>Bestseller</p>
+    </div>
+  </div>
+</div>
+
+<div class="categories">
+  <h2>Top categories</h2>
+  <div class="container">
+    <div class="category">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-web-dev-dark-bg.svg" alt="Web Development">
+      <h3>Web Development</h3>
+      <p>Learn the skills to build websites and web applications.</p>
+    </div>
+    <div class="category">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-data-science-dark-bg.svg" alt="Data Science">
+      <h3>Data Science</h3>
+      <p>Uncover insights and solve problems with data.</p>
+    </div>
+    <div class="category">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-business-dark-bg.svg" alt="Business">
+      <h3>Business</h3>
+      <p>Develop your skills for success in the business world.</p>
+    </div>
+    <div class="category">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-it-and-software-dark-bg.svg" alt="IT & Software">
+      <h3>IT & Software</h3>
+      <p>Gain in-demand IT and software skills.</p>
+    </div>
+    <div class="category">
+      <img src="https://www.udemy.com/staticx/udemy/images/v7/course-card/course-card-illustration-design-dark-bg.svg" alt="Design">
+      <h3>Design</h3>
+      <p>Explore graphic design, UX, and more.</p>
+    </div>
+  </div>
+</div>
+
+<div class="top-container">
+    <img src="F:\New Download\instructor.jpg" alt="Instructor" style="width: 300px; height: 300px; position: relative; top: -50px;">
+  </div>
+  
+  <div class="content">
+    <h1>Become an instructor</h1>
+    <p>Instructors from around the world teach millions of learners on Udemy. We provide the tools and skills to teach what you love.</p>
+    <button class="button">Start teaching today</button>
+  </div>
+  
+  <div class="footer">
+    <div class="footer-links">
+      <ul>
+        <li><a href="#">Udemy Business</a></li>
+        <li><a href="#">Teach on Udemy</a></li>
+        <li><a href="#">Get the app</a></li>
+        <li><a href="#">About us</a></li>
+        <li><a href="#">Contact us</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Help and Support</a></li>
+        <li><a href="#">Affiliate</a></li>
+        <li><a href="#">Investors</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">Terms</a></li>
+        <li><a href="#">Privacy policy</a></li>
+        <li><a href="#">Cookie settings</a></li>
+        <li><a href="#">Sitemap</a></li>
+        <li><a href="#">Accessibility statement</a></li>
+      </ul>
+    </div>
+    <a href="#"><img src="F:\New Download\logo-udemy.svg" alt="Logo" width="75" height="28"></a>
+  </div>
+
+<!-- <footer>
+    <div class="footer-links">
+      <a href="#">Udemy Business</a>
+      <a href="#">Teach on Udemy</a>
+      <a href="#">Get the app</a>
+      <a href="#">About us</a>
+      <a href="#">Contact us</a>
+    </div>
+    <div class="footer-links">
+      <a href="#">Careers</a>
+      <a href="#">Blog</a>
+      <a href="#">Help and Support</a>
+      <a href="#">Affiliate</a>
+      <a href="#">Investors</a>
+    </div>
+    <div class="footer-links">
+      <a href="#">Terms</a>
+      <a href="#">Privacy policy</a>
+      <a href="#">Cookie settings</a>
+      <a href="#">Sitemap</a>
+      <a href="#">Accessibility statement</a>
+    </div>
+  </footer> -->
+</body>
+</html>

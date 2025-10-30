@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Udemy Course</title>
+<!-- <link rel="style" href="style.css"> -->
+<!-- <link rel="script" href="script.js"> -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<iframe src="header.html" width="100%" height="100"></iframe>
+<style>
+body {
+  font-family: sans-serif;
+  margin: 0;
+  background-color: #f5f5f5;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+
+main {
+  background-color: #fff;
+  padding: 20px;
+  margin-top: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.course-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.course-info .title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+}
+
+.course-info .price {
+  font-size: 24px;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.course-info .button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.course-description {
+  margin-top: 20px;
+}
+
+.course-description p {
+  line-height: 1.6;
+  color: #555;
+}
+
+.course-details {
+  margin-top: 20px;
+}
+
+.course-details h3 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.course-details ul {
+  list-style: none;
+  padding: 0;
+}
+
+.course-details li {
+  margin-bottom: 5px;
+}
+
+.course-details li i {
+  margin-right: 5px;
+}
+
+.course-reviews {
+  margin-top: 20px;
+}
+
+.course-reviews h3 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.course-reviews .rating {
+  font-size: 18px;
+  font-weight: bold;
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+.course-reviews .reviews {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.course-reviews .review {
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 20px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.course-reviews .review h4 {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.course-reviews .review p {
+  line-height: 1.6;
+  color: #555;
+}
+
+footer {
+  background-color: #222;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+footer .logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+footer .links a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.module {
+  margin-bottom: 10px;
+}
+
+.module-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+}
+
+.module-duration {
+  font-size: 14px;
+  color: #666;
+  float: right;
+}
+
+.sub-modules {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: none;
+}
+
+.sub-modules li {
+  margin-bottom: 5px;
+}
+
+.sub-modules li span {
+  float: right;
+}
+
+.module:hover .sub-modules {
+  display: block;
+}
+
+
+.course-content {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.course-content h3 {
+  margin-top: 0;
+}
+
+.course-content p {
+  margin-bottom: 20px;
+}
+
+.module {
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+.module-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+}
+
+.module-duration {
+  font-size: 14px;
+  color: #666;
+  float: right;
+}
+
+.sub-modules {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: none;
+}
+
+.sub-modules li {
+  margin-bottom: 5px;
+}
+
+.sub-modules li span {
+  float: right;
+}
+
+.module:hover .sub-modules {
+  display: block;
+}
+
+
+.course-details {
+    margin-top: 20px;
+}
+
+.course-details h3 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.course-details ul {
+    list-style: none;
+    padding: 0;
+}
+
+.course-details li {
+    margin-bottom: 5px;
+}
+
+.course-details li i {
+    margin-right: 5px;
+}
+
+.module {
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+    cursor: pointer;
+}
+
+.module-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+.module-duration {
+    font-size: 14px;
+    color: #666;
+    float: right;
+}
+
+.sub-modules {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: none;
+}
+
+.sub-modules li {
+    margin-bottom: 5px;
+}
+
+.sub-modules li span {
+    float: right;
+}
+
+.module.expanded .sub-modules {
+    display: block;
+}
+</style>
+</head>
+<body>
+    <!-- <header>
+        <div class="container">
+            <div class="logo">
+                <a href="#"><img src="F:\New Download\logo-udemy.svg" alt="Logo" width="75" height="28"></a>
+            </div>
+            <nav>
+                <ul>
+                    <li>Categories</li>
+                    <li class="search-container">
+                        <input type="text" placeholder="Search for anything">
+                        <button class="search-icon">
+                          <i class="fas fa-search"></i>                       
+                         </button>
+                    </li>
+                </ul>
+            </nav>
+            <div class="right-nav">
+                <ul>
+                    <li>Udemy Business</li>
+                    <li>Teach on Udemy</li>
+                    <li>
+                    <a href="#"><i class="fas fa-shopping-cart"></i></a>
+                    </li>
+                    <li><button>Log in</button></li>
+                    <li><button class="sign-up-button">Sign up</button></li>
+                    <li>
+                      <a href="#"><i class="fas fa-globe"></i></a>                    
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header> -->
+<main>
+  <div class="container">
+    <div class="course-info">
+      <div>
+        <div class="title">100 Days of Code: The Complete Python Pro Bootcamp</div>
+        <p>Master Python by building 100 projects in 100 days. Learn data science, automation, build websites, games and apps!</p>
+        <div class="rating">Bestseller ★★★★★ (313,456 ratings) 1,341,213 students</div>
+        <p>Created by Dr. Angela Yu. Developer and Lead Instructor</p>
+        <p>Last updated 8/2024  English English, Arabic [Auto], 14 more</p>
+      </div>
+      <div>
+        <img src="F:\New Download\instructor.jpg" alt="Course Image" style="width: 300px; height: 200px;">
+        <!-- <div class="button">Preview this course</div>
+        <div class="price">$74.99</div>
+        <div class="button">Add to cart</div>
+        <div class="button">Buy now</div> -->
+        <div class="button">Preview this course</div>
+        <div class="price">$ 244.99</div>
+        <div class="button">Add to cart</div>
+        <div class="button">Buy now</div>
+        <p style="font-size: 12px;">30-Day Money-Back Guarantee</p>
+      </div>
+    </div>
+
+    <div class="course-description">
+      <h3>What you'll learn</h3>
+      <p>You will master the Python programming language by building 100 unique projects over 100 days. </p>
+      <p>You will be able to program in Python professionally.</p>
+      <p>You will learn automation, game, app and web development, data science and machine learning all using Python. </p>
+      <p>You will learn Selenium, Beautiful Soup, Request. Flask. Pandas. NumPv. Scikit Learn. </p>
+    </div>
+
+    <div class="course-details">
+      <h3>This course includes:</h3>
+      <ul>
+        <li><i></i> 54 hours on-demand video</li>
+        <li><i></i> Assignments</li>
+        <li><i></i> 226 articles</li>
+        <li><i></i> 147 downloadable resources</li>
+      </ul>
+    </div>
+
+    <div class="course-details">
+      <h3>Course content</h3>
+      <p>101 sections 640 lectures 58h 28m total length</p>
+      <ul>
+          <li class="module">
+              <span class="module-title">Day 1 - Beginner - Working with Variables in Python to Manage Data</span>
+              <span class="module-duration">18 lectures 1hr 36min</span>
+              <ul class="sub-modules">
+                  <li>What you're going to get from this course <span style="float: right;">Preview 03:27</span></li>
+                  <li>START HERE <span style="float: right;">02:53</span></li>
+                  <li>Downloadable Resources and Tips for Taking the Course <span style="float: right;">Preview 04:22</span></li>
+                  <li>Day 1 Goals: what we will make by the end of the day <span style="float: right;">02:30</span></li>
+                  <li>FAQ: Can I Use PyCharm/VSCode/Another Local Code Editor? <span style="float: right;">00:53</span></li>
+                  <li>Printing to the Console in Python <span style="float: right;">09:28</span></li>
+                  <li>How to Enrol for Free on Auditorium <span style="float: right;">10:12</span></li>
+                  <li>[Interactive Coding Exercise] Printing <span style="float: right;">07:26</span></li>
+                  <li>String Manipulation and Code Intelligence <span style="float: right;">09:46</span></li>
+                  <li>[Interactive Coding Exercise] Debugging Practice <span style="float: right;">03:51</span></li>
+                  <li>The Python Input Function <span style="float: right;">08:49</span></li>
+                  <li>[Interactive Coding Exercise] Input Function <span style="float: right;">11:27</span></li>
+                  <li>Python Variables <span style="float: right;">06:43</span></li>
+                  <li>[Interactive Coding Exercise] Variables <span style="float: right;">03:00</span></li>
+                  <li>Maximum Nr. of Repls <span style="float: right;">00:20</span></li>
+                  <li>Variable Naming <span style="float: right;">03:58</span></li>
+                  <li>Variable Naming Quiz <span style="float: right;">3 questions</span></li>
+                  <li>Day 1 Project: Band Name Generator <span style="float: right;">05:49</span></li>
+                  <li>Congratulations! Well done! <span style="float: right;">00:52</span></li>
+              </ul>
+          </li>
+          <li class="module">
+              <span class="module-title">Day 2 - Beginner - Understanding Data Types and How to Manipulate Strings</span>
+              <span class="module-duration">10 lectures 1hr 6min</span>
+              <ul class="sub-modules">
+                  <li>Day 2 Goals: what we will make by the end of the day <span style="float: right;">01:46</span></li>
+                  <li>Python Primitive Data Types <span style="float: right;">07:58</span></li>
+                  <li>Data Types Quiz <span style="float: right;">3 questions</span></li>
+                  <li>Type Error, Type Checking and Type Conversion <span style="float: right;">07:19</span></li>
+                  <li>[Interactive Coding Exercise] Data Types <span style="float: right;">03:34</span></li>
+                  <li>Mathematical Operations in Python <span style="float: right;">08:27</span></li>
+                  <li>[Interactive Coding Exercise] BMI Calculator <span style="float: right;">06:14</span></li>
+                  <li>Number Manipulation and F Strings in Python <span style="float: right;">08:10</span></li>
+                  <li>[Interactive Coding Exercise] Life in Weeks <span style="float: right;">03:31</span></li>
+                  <li>Mathematical Operations Quiz <span style="float: right;">3 questions</span></li>
+                  <li>Day 2 Project: Tip Calculator <span style="float: right;">18:20</span></li>
+                  <li>You are already in the top 50% <span style="float: right;">00:29</span></li>
+              </ul>
+          </li>
+          <li class="module">
+            <span class="module-title">Day 3 - Beginner - Control Flow and Logical Operators</span>
+            <span class="module-duration">13 lectures 1hr 23min</span>
+          </li>
+          <li class="module">
+            <span class="module-title">Day 4 - Beginner - Randomisation and Python Lists</span>
+            <span class="module-duration">9 lectures 1hr 7min</span>
+          </li>
+          <li class="module">
+            <span class="module-title">Day 5 - Beginner - Python Loops</span>
+            <span class="module-duration">9 lectures 50min</span>
+          </li>
+          <li class="module">
+            <span class="module-title">Day 6 - Beginner - Python Functions & Karel</span>
+            <span class="module-duration">9 lectures 1hr 23min</span>
+          </li>
+          <li class="module">
+            <span class="module-title">Day 7 - Beginner - Hangman</span>
+            <span class="module-duration">13 lectures 57 min</span>
+          </li>
+          <li class="module">
+            <span class="module-title">Day 8 - Beginner - Function Parameters & Caesar Cipher</span>
+            <span class="module-duration">10 lectures thr 16min</span>
+          </li>
+          <li class="module">
+            <span class="module-title">Day 9 - Beginner - Dictionaries, Nesting and the Secret Auction><span style="float: right;">8 lectures 58min</span></li>
+        <li style="text-align: center;">91 more sections</li>
+      </ul>
+    </div>
+
+    <div class="course-details">
+      <h3>Requirements</h3>
+      <ul>
+        <li>No programming experience needed - I'll teach you everything you need to know</li>
+        <li>A Mac or PC computer with access to the internet</li>
+        <li>No paid software required - I'll teach you how to use PyCharm, Jupyter Notebooks and Google Colab</li>
+        <li>I'll walk you through, step-by-step how to get all the software installed and set up</li>
+      </ul>
+    </div>
+
+    <div class="course-content">
+      <div class="sidebar">
+        <div class="module" id="module1">
+          <h3>Day 1 - Beginner - Working with Variables in Python to Manage Data</h3>
+          <ul class="submodule" style="display: none;">
+            <li>What you're going to get from this course</li>
+            <li>START HERE</li>
+            <li>Downloadable Resources and Tips for Taking the Course</li>
+            <li>Day 1 Goals: what we will make by the end of the day</li>
+            <li>Download and Setup PyCharm for Learning</li>
+            <li>Printing to the Console in Python</li>
+            <li>Printing Practice</li>
+            <li>String Manipulation and Code Intelligence</li>
+            <li>Debugging Practice</li>
+            <li>The Python Input Function</li>
+            <li>Python Variables</li>
+            <li>Variables</li>
+            <li>Variable Naming</li>
+            <li>Variable Naming Quiz</li>
+            <li>Day 1 Project: Band Name Generator</li>
+            <li>Congratulations! Well done!</li>
+          </ul>
+        </div>
+    
+        <div class="module" id="module2">
+          <h3>Day 2 - Beginner - Understanding Data Types and How to Manipulate Strings</h3>
+          <ul class="submodule" style="display: none;">
+            <li>Day 2 Goals: what we will make by the end of the day</li>
+            <li>Python Primitive Data Types</li>
+            <li>Data Types Quiz</li>
+            <li>Type Error, Type Checking and Type Conversion</li>
+            <li>Mathematical Operations in Python</li>
+            <li>BMI Calculator</li>
+            <li>Number Manipulation and F Strings in Python</li>
+            <li>Mathematical Operations Quiz</li>
+            <li>Day 2 Project: Tip Calculator</li>
+            <li>You are already in the top 50%</li>
+          </ul>
+        </div>
+    
+        <div class="module" id="module3">
+          <h3>Day 3 - Beginner - Control Flow and Logical Operators</h3>
+          <ul class="submodule" style="display: none;">
+            <li>Day 3 Goals: what we will make by the end of the day</li>
+            <li>Get Access to the Monthly App Brewery Newsletter</li>
+            <li>Control Flow with if / else and Conditional Operators</li>
+            <li>Introducina the Modulo</li>
+            <li>Logical Operators</li>
+            <li>Logical Operators Quiz</li>
+            <li>Day 3 Project: Treasure Island</li>
+            <li>Share and Show off your Project!</li>
+          </ul>
+        </div>
+    
+        <div class="module" id="module4">
+          <h3>Day 4 - Beginner - Randomisation and Python Lists</h3>
+          <ul class="submodule" style="display: none;">
+          </ul>
+        </div>
+    
+        <div class="module" id="module5">
+          <h3>Day 5 - Beginner - Python Loops</h3>
+          <ul class="submodule" style="display: none;">
+          </ul>
+        </div>
+    
+        <div class="module" id="module6">
+          <h3>Day 6 - Beginner - Python Functions & Karel</h3>
+          <ul class="submodule" style="display: none;">
+          </ul>
+        </div>
+    
+        <div class="module" id="module7">
+          <h3>Day 7 - Beginner - Hangman</h3>
+          <ul class="submodule" style="display: none;">
+          </ul>
+        </div>
+    
+        <div class="module" id="module8">
+          <h3>Day 8 - Beginner - Function Parameters & Caesar Cipher</h3>
+          <ul class="submodule" style="display: none;">
+          </ul>
+        </div>
+    
+        <div class="module" id="module9">
+          <h3>Day 9 - Beginner - Dictionaries, Nesting and the Secret Auction</h3>
+          <ul class="submodule" style="display: none;">
+          </ul>
+        </div>
+    
+        <div class="module" id="module10">
+          <h3>Day 10 - Beginner - Functions with Outputs</h3>
+          <ul class="submodule" style="display: none;">
+          </ul>
+        </div>
+      </div>
+    
+      <div class="content">
+        </div>
+    </div>
+    
+
+
+
+
+    <div class="course-description">
+      <h3>Description</h3>
+      <p>Welcome to the 100 Days of Code - The Complete Python Pro Bootcamp, the only course you need to learn to code with Python. With over 500,000 5 STAR reviews and a 4.8 average, my courses are some of the HIGHEST RATED courses in the history of Udemy!</p>
+      <p>100 days, 1 hour per day, learn to build 1 project per day, this is how you master Python.</p>
+      <p>At 60+ hours, this Python course is without a doubt the most comprehensive Python course available anywhere online. Even if you have zero programming experience, this course will take you from beginner to professional. Here's why:</p>
+      <p>The course is taught by the lead instructor at the App Brewery, London's best in-person programming Bootcamp</p>
+      <p style="text-align: center;">Show more</p>
+    </div>
+
+    <div class="course-reviews">
+      <h3>Featured review</h3>
+      <div class="review">
+        <div style="display: flex; align-items: center;">
+          <img src="F:\New Download\instructor.jpg" alt="Profile Picture" style="width: 40px; height: 40px; margin-right: 10px;">
+          <div>
+            <h4>David K.</h4>
+            <p>51 courses</p>
+            <p>36 reviews</p>
+          </div>
+        </div>
+        <div class="rating">★★★★★ 3 years ago</div>
+        <p>Angela is a great teacher and I have taken some other courses of hers. This one seems to be of the same great quality. If you want a simple code-along, this is not for you. Angela will Challenge you to actually use what she teaches you many times along the way. You WILL know how to program Python when you finish this course!</p>
+        <div style="display: flex; align-items: center; margin-top: 10px;">
+          <button>helpful?</button>
+          <button>Report</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="course-details">
+      <h3>Frequently Bought Together</h3>
+      <div class="reviews">
+        <div class="review">
+          <img src="F:\New Download\instructor.jpg" alt="Course Image" style="width: 150px; height: 100px;">
+          <h4>100 Days of Code: The Complete Python Pro Bootcamp</h4>
+          <div class="rating">4.7 ★★★★☆ (313,456)</div>
+          <p>Bestseller</p>
+          <div class="price">$74.99</div>
+        </div>
+        <div class="review">
+          <h4>Python Mega Course: Learn Python in 60 Days, Build 20 Apps</h4>
+          <div class="rating">4.6 ★★★★★ (67,280)</div>
+          <div class="price">$74.99</div>
+        </div>
+        <div class="review">
+          <h4>The Complete Python Developer</h4>
+          <div class="rating">4.6 ★★★★★ (56,160)</div>
+          <div class="price">$74.99</div>
+        </div>
+      </div>
+      <p style="text-align: center;">Total: $224.97</p>
+      <div style="text-align: center;">
+        <button>Add all to cart</button>
+      </div>
+    </div>
+
+    <div class="course-details">
+      <h3>Instructor</h3>
+      <div style="display: flex; align-items: center;">
+        <img src="F:\New Download\instructor.jpg" alt="Profile Picture" style="width: 40px; height: 40px; margin-right: 10px;">
+        <div>
+          <h4>Dr. Angela Yu, Developer and Lead Instructor</h4>
+          <p>Developer and Lead Instructor</p>
+          <div class="rating">★4.7 Instructor Rating</div>
+          <p>857,669 Reviews</p>
+          <p>2,807,692 Students</p>
+          <p>7 Courses</p>
+        </div>
+      </div>
+      <p>I'm Angela, I'm a developer with a passion for teaching. I'm the lead instructor at the London App Brewery, London's leading Programming Bootcamp. I've helped hundreds of thousands of students learn to code and change their lives by becoming a developer. I've been invited by companies such as Twitter, Facebook and Google to teach their employees.</p>
+      <p>My first foray into programming was when I was just 12 years old, wanting to build my own Space Invader game. Since then, I've made hundred of websites, apps and games. But most importantly, I realised that my greatest passion</p>
+      <p style="text-align: center;">Show more</p>
+    </div>
+
+    <div class="course-reviews">
+      <h3>★4.7 course rating • 313K ratings</h3>
+      <div class="reviews">
+        <div class="review">
+          <div style="display: flex; align-items: center;">
+            <div style="margin-right: 10px;">ZJ</div>
+            <div>
+              <h4>Ziebhar J.</h4>
+              <p>2 weeks ago</p>
+            </div>
+          </div>
+          <p>I learned a lot from this crash course.</p>
+          <div style="display: flex; align-items: center; margin-top: 10px;">
+            <button>helpful?</button>
+            <button><i class="fas fa-heart"></i></button>
+          </div>
+        </div>
+        <div class="review">
+          <div style="display: flex; align-items: center;">
+            <div style="margin-right: 10px;">EC</div>
+            <div>
+              <h4>Earl Gian C.</h4>
+              <p>2 weeks ago</p>
+            </div>
+          </div>
+          <p>Course has a really nice progression of topics that is sensible and well-thought of. To expand, this course does not just throw concepts and syntax to your face, you are presented with use-cases and real-world problem uses as y...</p>
+          <div style="display: flex; align-items: center; margin-top: 10px;">
+            <button>helpful?</button>
+            <button><i class="fas fa-heart"></i></button>
+          </div>
+        </div>
+        <div class="review">
+          <div style="display: flex; align-items: center;">
+            <div style="margin-right: 10px;">EA</div>
+            <div>
+              <h4>Eugene A.</h4>
+              <p>3 weeks ago</p>
+            </div>
+          </div>
+          <p>Amazing course. I have done a couple of Python courses, still didnt really know what to do with it or how I could use it. This course has changed all that. Finally I feel competent using Python</p>
+          <div style="display: flex; align-items: center; margin-top: 10px;">
+            <button>helpful?</button>
+            <button><i class="fas fa-heart"></i></button>
+          </div>
+        </div>
+        <div class="review">
+          <div style="display: flex; align-items: center;">
+            <div style="margin-right: 10px;">HF</div>
+            <div>
+              <h4>Haris F.</h4>
+              <p>a month ago</p>
+            </div>
+          </div>
+          <p>The instructor explains python concepts well, and shows you how to use different libraries for automation and similar tasks.</p>
+          <div style="display: flex; align-items: center; margin-top: 10px;">
+            <button>helpful?</button>
+            <button><i class="fas fa-heart"></i></button>
+          </div>
+        </div>
+      </div>
+      <p style="text-align: center;">Show all reviews</p>
+    </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="logo">udemy</div>
+    <p>Top companies choose Udemy Business to build in-demand career skills.</p>
+    <div>
+      <img src="/u2kQf7w.png" alt="Nasdaq" style="width: 80px;">
+      <img src="B94k9K1.png" alt="box" style="width: 80px;">
+      <img src="Vq5c5oL.png" alt="NetApp" style="width: 80px;">
+      <img src="F://location/d8z6O9o.png" alt="eventbrite" style="width: 80px;">
+    </div>
+    <div class="links">
+      <a href="#">Udemy Business</a>
+      <a href="#">Teach on Udemy</a>
+      <a href="#">Get the app</a>
+      <a href="#">About us</a>
+      <a href="#">Contact us</a>
+      <a href="#">Careers</a>
+      <a href="#">Blog</a>
+      <a href="#">Help and Support</a>
+      <a href="#">Affiliate</a>
+      <a href="#">Investors</a>
+      <a href="#">Terms</a>
+      <a href="#">Privacy policy</a>
+      <a href="#">Cookie settings</a>
+      <a href="#">Sitemap</a>
+      <a href="#">Accessibility statement</a>
+    </div>
+    <p>&copy; 2024 Udemy, Inc.</p>
+    <button style="background-color: transparent; border: none; cursor: pointer; color: #fff; font-size: 16px;">English</button>
+  </div>
+</footer>
+<script>
+  const modules = document.querySelectorAll('.module');
+  const submodules = document.querySelectorAll('.submodule');
+  
+  modules.forEach(module => {
+    module.addEventListener('click', () => {
+      const submodule = module.querySelector('.submodule');
+      if (submodule.style.display === 'none') {
+        submodule.style.display = 'block';
+        module.classList.add('active');
+      } else {
+        submodule.style.display = 'none';
+        module.classList.remove('active');
+      }
+    });
+  });
+  </script>
+</body>
+
+
+</html>

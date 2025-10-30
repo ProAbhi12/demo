@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.header {
+  background-color: #fff;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+  display:flex;
+}
+
+.logo {
+  float: left;
+  margin-right: 20px;
+}
+
+.logo img {
+  height: 30px;
+}
+
+.nav {
+  float: left;
+}
+
+.nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav li {
+  display: inline-block;
+  margin-right: 20px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #333;
+}
+
+.search {
+    position: relative;
+    margin: 0 15px;
+}
+
+.search {
+  float: right;
+  margin-right: 20px;
+}
+
+.search input {
+  /* padding: 10px; */
+  border: 1px solid #ccc;
+
+    padding: 8px 10px;
+    border-radius: 20px;
+    width: 320px;
+}
+
+.search-icon {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+<div class="header">
+  <div class="logo">
+    <img src="https://www.udemy.com/staticx/udemy/images/v7/logo-udemy.svg" alt="Udemy Logo">
+  </div>
+  <div class="nav">
+    <ul>
+      <li><a href="#">Categories</a></li>
+    </ul>
+  </div>
+  <div class="search">
+    <input type="text" placeholder="Search for anything">
+    <button class="search-icon"><i class="fas fa-search"></i></button>
+  </div>
+  <div class="nav">
+    <ul>
+      <li><a href="#">Udemy Business</a></li>
+      <li><a href="#">Teach on Udemy</a></li>
+    </ul>
+  </div>
+  <div class="nav">
+    <ul>
+        <a href="#" class="icon-link"><i class="fas fa-shopping-cart"></i></a>
+        <li><a href="#">Log in</a></li>
+      <li><a href="#">Sign up</a></li>
+      <a href="#" class="icon-link"><i class="fas fa-globe"></i></a>
+    </ul>
+  </div>
+</div>
